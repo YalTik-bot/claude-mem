@@ -1,0 +1,508 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FDAAA7151B20221B3CE55BDF /* SamsungTVKit in Frameworks */ = {isa = PBXBuildFile; productRef = 89DD27E01A3D8FFFEA7AC35D /* SamsungTVKit */; };
+		2B0A4F02DE7D86FAA08AF80E /* RemoteOneViewModels in Frameworks */ = {isa = PBXBuildFile; productRef = 75B909BBE9C5037FF7CBE71F /* RemoteOneViewModels */; };
+		AE46F3F82983D5133946127B /* SamsungTVKit in Frameworks */ = {isa = PBXBuildFile; productRef = B7F7BC4C38534AB556EDBDBD /* SamsungTVKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F65D60935C944A7FF267A743 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0C7DC7B1B801F66F8D60F120;
+			remoteInfo = RemoteOne;
+		};
+		BE0DA545C74EB85BD26AD00A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0C7DC7B1B801F66F8D60F120;
+			remoteInfo = RemoteOne;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9D4FB5CAC7BDDDDD5F84FE58 /* RemoteOne.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RemoteOne.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27367D3EAF3E00C7B9FE7081 /* RemoteOneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RemoteOneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BA848108C8E0ACE698F9E30 /* RemoteOneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RemoteOneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		707A1B8AA6F495C9BF6658C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3905D7917F2B3429490B01CF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F0AB81E6A883792F5FE9F4B8 /* RemoteOne */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RemoteOne;
+			sourceTree = "<group>";
+		};
+		D17B7C85CCA3ECB9EAE553A0 /* RemoteOneTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RemoteOneTests;
+			sourceTree = "<group>";
+		};
+		430573D45F9FD8777F6DB707 /* RemoteOneUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RemoteOneUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		406756CFD86814B83B690259 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FDAAA7151B20221B3CE55BDF /* SamsungTVKit in Frameworks */,
+				2B0A4F02DE7D86FAA08AF80E /* RemoteOneViewModels in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9EFDE0CAD89549E1C3909F69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE46F3F82983D5133946127B /* SamsungTVKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E0506B280EDA5CCDD1F7BE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAD58DE7366495DB4650CFEF = {
+			isa = PBXGroup;
+			children = (
+				3905D7917F2B3429490B01CF /* README.md */,
+				F0AB81E6A883792F5FE9F4B8 /* RemoteOne */,
+				D17B7C85CCA3ECB9EAE553A0 /* RemoteOneTests */,
+				430573D45F9FD8777F6DB707 /* RemoteOneUITests */,
+				2245023265AE4CF87D02C8B6 /* Config */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2245023265AE4CF87D02C8B6 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				707A1B8AA6F495C9BF6658C2 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D4FB5CAC7BDDDDD5F84FE58 /* RemoteOne.app */,
+				27367D3EAF3E00C7B9FE7081 /* RemoteOneTests.xctest */,
+				6BA848108C8E0ACE698F9E30 /* RemoteOneUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C7DC7B1B801F66F8D60F120 /* RemoteOne */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1825231A90B564F152C7D5C /* Build configuration list for PBXNativeTarget "RemoteOne" */;
+			buildPhases = (
+				AC39557C7C6DCAF408AD9D22 /* Sources */,
+				406756CFD86814B83B690259 /* Frameworks */,
+				6032C21BD17E51FFD8E155C2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F0AB81E6A883792F5FE9F4B8 /* RemoteOne */,
+			);
+			name = RemoteOne;
+			packageProductDependencies = (
+				89DD27E01A3D8FFFEA7AC35D /* SamsungTVKit */,
+				75B909BBE9C5037FF7CBE71F /* RemoteOneViewModels */,
+			);
+			productName = RemoteOne;
+			productReference = 9D4FB5CAC7BDDDDD5F84FE58 /* RemoteOne.app */;
+			productType = "com.apple.product-type.application";
+		};
+		64FB6E37AB32E917017A135F /* RemoteOneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B198B61AE48BEDA9AE804E9 /* Build configuration list for PBXNativeTarget "RemoteOneTests" */;
+			buildPhases = (
+				CB5325FECD1325802B19ED10 /* Sources */,
+				9EFDE0CAD89549E1C3909F69 /* Frameworks */,
+				0BC2A91B9AD30211F07C2663 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D086A4207D8AB818940FB3FC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D17B7C85CCA3ECB9EAE553A0 /* RemoteOneTests */,
+			);
+			name = RemoteOneTests;
+			packageProductDependencies = (
+				B7F7BC4C38534AB556EDBDBD /* SamsungTVKit */,
+			);
+			productName = RemoteOneTests;
+			productReference = 27367D3EAF3E00C7B9FE7081 /* RemoteOneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		949BE95CE00A5ACF518B0AE8 /* RemoteOneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C31FEC569B526A498A0C8A8 /* Build configuration list for PBXNativeTarget "RemoteOneUITests" */;
+			buildPhases = (
+				3D6065657E468E42BF16EC05 /* Sources */,
+				31E0506B280EDA5CCDD1F7BE /* Frameworks */,
+				A1C932C16F0026A888F9E274 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5257CD8C705EF72073C7C843 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				430573D45F9FD8777F6DB707 /* RemoteOneUITests */,
+			);
+			name = RemoteOneUITests;
+			packageProductDependencies = (
+			);
+			productName = RemoteOneUITests;
+			productReference = 6BA848108C8E0ACE698F9E30 /* RemoteOneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0C7DC7B1B801F66F8D60F120 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					64FB6E37AB32E917017A135F = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 0C7DC7B1B801F66F8D60F120;
+					};
+					949BE95CE00A5ACF518B0AE8 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 0C7DC7B1B801F66F8D60F120;
+					};
+				};
+			};
+			buildConfigurationList = 2929D8BC0CA11EC77EAF5AA0 /* Build configuration list for PBXProject "RemoteOne" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAD58DE7366495DB4650CFEF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A46A1BCE0B67C45BEC8F435B /* XCLocalSwiftPackageReference "RemoteOneKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0C7DC7B1B801F66F8D60F120 /* RemoteOne */,
+				64FB6E37AB32E917017A135F /* RemoteOneTests */,
+				949BE95CE00A5ACF518B0AE8 /* RemoteOneUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6032C21BD17E51FFD8E155C2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BC2A91B9AD30211F07C2663 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1C932C16F0026A888F9E274 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC39557C7C6DCAF408AD9D22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB5325FECD1325802B19ED10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D6065657E468E42BF16EC05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D086A4207D8AB818940FB3FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0C7DC7B1B801F66F8D60F120 /* RemoteOne */;
+			targetProxy = F65D60935C944A7FF267A743 /* PBXContainerItemProxy */;
+		};
+		5257CD8C705EF72073C7C843 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0C7DC7B1B801F66F8D60F120 /* RemoteOne */;
+			targetProxy = BE0DA545C74EB85BD26AD00A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		040AAFB8D89243F939FA5198 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		054234AF65B7C69E533A7AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		54F78834EDCD8DF100859751 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Remote One";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		529C84F60E277681CECB5344 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Remote One";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+		7ABBE4E3D4053DB3ED3B08BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RemoteOne.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RemoteOne";
+			};
+			name = Debug;
+		};
+		2FA2168F9A35EC7EB9A6D68C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RemoteOne.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RemoteOne";
+			};
+			name = Release;
+		};
+		1ED7ACB59BDB48072C3EAD29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = RemoteOne;
+			};
+			name = Debug;
+		};
+		564FDCD17F757D2D58E8D0CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remoteone.ios.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = RemoteOne;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2929D8BC0CA11EC77EAF5AA0 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				040AAFB8D89243F939FA5198 /* Debug */,
+				054234AF65B7C69E533A7AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1825231A90B564F152C7D5C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54F78834EDCD8DF100859751 /* Debug */,
+				529C84F60E277681CECB5344 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B198B61AE48BEDA9AE804E9 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABBE4E3D4053DB3ED3B08BC /* Debug */,
+				2FA2168F9A35EC7EB9A6D68C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3C31FEC569B526A498A0C8A8 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1ED7ACB59BDB48072C3EAD29 /* Debug */,
+				564FDCD17F757D2D58E8D0CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A46A1BCE0B67C45BEC8F435B /* XCLocalSwiftPackageReference "RemoteOneKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RemoteOneKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		89DD27E01A3D8FFFEA7AC35D /* SamsungTVKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SamsungTVKit;
+		};
+		75B909BBE9C5037FF7CBE71F /* RemoteOneViewModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RemoteOneViewModels;
+		};
+		B7F7BC4C38534AB556EDBDBD /* SamsungTVKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SamsungTVKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
