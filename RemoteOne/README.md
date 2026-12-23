@@ -6,17 +6,29 @@ Wi-Fi: no account, no cloud, no tracking.
 > **Hardware status:** not yet tested on a physical UE55KU6000. Go through
 > [docs/DEVICE_TEST_CHECKLIST.md](docs/DEVICE_TEST_CHECKLIST.md) before relying on it.
 
-## Install on your iPhone
+## Install on your iPhone without a Mac
 
-You need a Mac with Xcode 16 or later, and an iPhone with iOS 17 or later. A free Apple account is enough.
+GitHub builds the app on its own Mac. You sign it on a Windows PC with your own Apple account.
+You need an iPhone with iOS 17 or later and a USB cable. These steps haven't been tried with this app yet.
 
-1. Open `RemoteOne.xcodeproj`.
-2. Select the RemoteOne target › **Signing & Capabilities**, and choose your team. Change the bundle identifier
-   `app.remoteone.ios` to something of your own, such as `be.yourname.remoteone`.
-3. Connect the iPhone by cable and trust the Mac. Turn on **Settings › Privacy & Security › Developer Mode**.
-4. Choose your iPhone at the top of Xcode and press Run.
-5. With a free account: allow yourself under **Settings › General › VPN & Device Management**. The app then works for
-   7 days, after which you run it again from Xcode. A paid account extends that to a year and allows TestFlight.
+1. On GitHub, open **Actions › Remote One (iOS)**, choose the latest successful run, and download
+   **RemoteOne-unsigned-ipa** at the bottom. Unzip it once to get `RemoteOne-unsigned.ipa`.
+2. Install iTunes and iCloud from Apple's website, not from the Microsoft Store, and then
+   [Sideloadly](https://sideloadly.io) from its official site.
+3. Connect the iPhone, trust the PC, drag the `.ipa` into Sideloadly, enter an Apple account and press Start.
+4. On the iPhone, trust yourself under **Settings › General › VPN & Device Management**, and turn on
+   **Settings › Privacy & Security › Developer Mode**.
+
+With a free account the app stops after 7 days; sign it again the same way. Sideloadly isn't made by Apple and
+handles your Apple account, so consider a separate account for it.
+
+A paid Apple Developer account (99 USD a year) allows TestFlight instead: no PC tool and no weekly renewal.
+That needs an extra signing step in the workflow, which isn't there yet.
+
+## Install with a Mac
+
+You need Xcode 16 or later. Open `RemoteOne.xcodeproj`, choose your team and your own bundle identifier under
+**Signing & Capabilities**, turn on Developer Mode on the iPhone, select it in Xcode and press Run.
 
 On the TV: turn it on, connect it to the same network, and choose **Allow** when it asks.
 

@@ -32,7 +32,18 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild build -project RemoteOne.xcodeproj -scheme RemoteOne -configuration Release \
-            -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO -quiet
+            -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO -derivedDataPath DeviceBuild -quiet
+      # For people without a Mac: a Windows tool signs this with their own Apple account.
+      - name: Package as IPA
+        run: |
+          mkdir -p Package/Payload
+          cp -R DeviceBuild/Build/Products/Release-iphoneos/RemoteOne.app Package/Payload/
+          (cd Package && zip -qry RemoteOne-unsigned.ipa Payload)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RemoteOne-unsigned-ipa
+          path: RemoteOne/Package/RemoteOne-unsigned.ipa
+          if-no-files-found: error
       - name: App tests against the mock TV
         run: |
           set -o pipefail
