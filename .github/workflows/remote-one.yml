@@ -1,0 +1,72 @@
+name: Remote One (iOS)
+
+on:
+  pull_request:
+    paths: ['RemoteOne/**', '.github/workflows/remote-one.yml']
+  push:
+    branches: [main]
+    paths: ['RemoteOne/**', '.github/workflows/remote-one.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: remote-one-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: RemoteOne
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: xcodebuild -version && swift --version
+      - name: Engine and view model tests
+        run: swift test --package-path RemoteOneKit
+      - name: Build for a real iPhone, unsigned
+        run: |
+          set -o pipefail
+          xcodebuild build -project RemoteOne.xcodeproj -scheme RemoteOne -configuration Release \
+            -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO -derivedDataPath DeviceBuild -quiet
+      # For people without a Mac: a Windows tool signs this with their own Apple account.
+      - name: Package as IPA
+        run: |
+          mkdir -p Package/Payload
+          cp -R DeviceBuild/Build/Products/Release-iphoneos/RemoteOne.app Package/Payload/
+          (cd Package && zip -qry RemoteOne-unsigned.ipa Payload)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RemoteOne-unsigned-ipa
+          path: RemoteOne/Package/RemoteOne-unsigned.ipa
+          if-no-files-found: error
+      - name: App tests against the mock TV
+        run: |
+          set -o pipefail
+          python3 Tools/mock_tv.py > mock.log 2>&1 &
+          HOST=$(ipconfig getifaddr en0 || echo 127.0.0.1)
+          DEVICE=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          p=[x for r in sorted(d) if 'iOS' in r for x in d[r] if x['name'].startswith('iPhone')]
+          print(p[-1]['udid'])")
+          echo "Mock TV at $HOST, simulator $DEVICE"
+          TEST_RUNNER_MOCK_TV_HOST=$HOST xcodebuild test -project RemoteOne.xcodeproj -scheme RemoteOne \
+            -destination "id=$DEVICE" -resultBundlePath Results.xcresult -parallel-testing-enabled NO -quiet
+      - name: Export screenshots
+        if: always()
+        run: |
+          xcrun xcresulttool export attachments --path Results.xcresult --output-path Screenshots || true
+          cat mock.log || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remote-one-results
+          path: |
+            RemoteOne/Screenshots
+            RemoteOne/Results.xcresult
+          if-no-files-found: ignore
