@@ -4,7 +4,7 @@ on:
   pull_request:
     paths: ['RemoteOne/**', '.github/workflows/remote-one.yml']
   push:
-    branches: [main, 'claude/**']
+    branches: [main]
     paths: ['RemoteOne/**', '.github/workflows/remote-one.yml']
   workflow_dispatch:
 
